@@ -55,3 +55,5 @@ If you try out the latter, note that you have to change the probabilities then.
 If you have finnished modifying the algorithm-config, read and create the algorithm as follows:
 <pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/yourAlgorithmConfig.xml");
 </code></pre>
+
+![algorithm](https://github.com/jsprit/misc-rep/blob/master/wiki-images/algorithm.png)
