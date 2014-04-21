@@ -57,6 +57,3 @@ If you have finnished modifying the algorithm-config, read and create the algori
 </code></pre>
 
 
-
-<img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm.png" style="width: 50%; height: 50%"/>
-
