@@ -56,4 +56,7 @@ If you have finnished modifying the algorithm-config, read and create the algori
 <pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/yourAlgorithmConfig.xml");
 </code></pre>
 
-![algorithm](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm.png)
+
+
+<img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm.png" style="width: 50%; height: 50%"/>
+
