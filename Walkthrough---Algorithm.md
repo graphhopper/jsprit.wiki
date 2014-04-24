@@ -118,6 +118,8 @@ Note that if you set your own objective function, your insertion heuristic shoul
 <pre><code>algorithmBuilder.addDefaultCostCalculators();
 </code></pre>
 
+This adds the default objective function and its corresponding insertion costs calculation to penalyze bad and/or reward good insertion moves.
+
 ##### Add default (core) constraints and updater
 <pre><code>algorithmBuilder.addCoreConstraints();
 </code></pre>
