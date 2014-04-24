@@ -124,11 +124,11 @@ Note that if you set your own objective function, your insertion heuristic shoul
 
 This basically adds capacity and time-window constraints.
 
-##### Add your own <code>core.algorithm.state.StateManager</code>
+##### Set your own <code>core.algorithm.state.StateManager</code>
 <pre><code>algorithmBuilder.setStateManager(stateManager);
 </code></pre>
 
-##### Add your own <code>core.problem.constraint.ConstraintManager</code>
+##### Set your own <code>core.problem.constraint.ConstraintManager</code>
 <pre><code>algorithmBuilder.setStateAndConstraintManager(stateManager, constraintManager);
 </code></pre>
 
