@@ -10,8 +10,8 @@ If you just want to read a configured algorithm, code the following line:
 
 The same algorithm can be configured in-code and read like this:
 
-<pre><code>AlgorithmConfig config = new AlgorithmConfig();
-XMLConfiguration xmlConfig = config.getXMLConfiguration();
+<pre><code>AlgorithmConfig myAlgorithmConfig = new AlgorithmConfig();
+XMLConfiguration xmlConfig = myAlgorithmConfig.getXMLConfiguration();
 xmlConfig.setProperty("iterations", 2000);
 xmlConfig.setProperty("construction.insertion[@name]","bestInsertion");
 		
@@ -36,6 +36,8 @@ xmlConfig.setProperty(searchStrategy + "(1).modules.module(0).ruin[@name]","radi
 xmlConfig.setProperty(searchStrategy + "(1).modules.module(0).ruin.share","0.15");
 xmlConfig.setProperty(searchStrategy + "(1).modules.module(0).insertion[@name]","bestInsertion");
 xmlConfig.setProperty(searchStrategy + "(1).probability","0.5");
+
+VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.createAlgorithm(problem,myAlgorithmConfig);
 </code></pre>
 
 
