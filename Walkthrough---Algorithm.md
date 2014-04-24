@@ -68,5 +68,10 @@ xml
     &lt;iterations&gt;50&lt;/iterations&gt;
 &lt;/prematureBreak&gt;
 </code></pre>
+in-code
+<pre><code>VariationCoefficientTermination prematureTermination = new VariationCoefficientTermination(50, 0.01);
+vra.setPrematureAlgorithmTermination(prematureTermination);
+vra.addListener(prematureTermination);
+</code></pre>
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
