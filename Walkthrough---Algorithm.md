@@ -108,3 +108,5 @@ By default, the sum of fixed and variable transportation costs are minimized. Th
 <pre><code>VehicleRoutingAlgorithmBuilder algorithmBuilder = new VehicleRoutingAlgorithmBuilder(problem, "myAlgorithmConfig.xml");
 algorithmBuilder.setObjectiveFunction(objectiveFunction);
 </code></pre>
+
+##### Add default (core) constraints and updater
