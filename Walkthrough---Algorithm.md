@@ -104,6 +104,8 @@ Note that - depending on the listener - your implementation should be fast, othe
 #### Customize your algorithm with <code>core.algorithm.VehicleRoutingAlgorithmBuilder</code>
 <pre><code>VehicleRoutingAlgorithmBuilder algorithmBuilder = new VehicleRoutingAlgorithmBuilder(problem, "myAlgorithmConfig.xml");</code></pre>
 
+The basic structure of the meta-heuristic is still configured in the xml-file (myAlgorithmConfig.xml) or in AlgorithmConfig.java (see above). However, you can set your own objective function and define your own constraints.
+
 ##### Set custom objective function
 By default, the sum of fixed and variable transportation costs are minimized. Thus if you do not set your own objective, the algorithm grabs the costs-parameters you defined in core.problem.vehicle.VehicleTypeImpl.java and calculates total transportation costs accordingly. If you want to define your own, make it like this
 
@@ -126,9 +128,12 @@ This basically adds capacity and time-window constraints.
 <pre><code>algorithmBuilder.setStateManager(stateManager);
 </code></pre>
 
-
 ##### Add your own <code>core.problem.constraint.ConstraintManager</code>
 <pre><code>algorithmBuilder.setStateAndConstraintManager(stateManager, constraintManager);
 </code></pre>
 
 If you want to add your own constraints you need to define your own stateManager as well.
+
+##### Build the algorithm
+<pre><code>algorithmBuilder.build();
+</code></pre>
