@@ -4,7 +4,7 @@ There are basically three ways to configure and create an algorithm:
 2. configure it in-code
 3. build it from scratch 
 
-If you just want to read an in-file configuration, code:
+If you just want to read a configured algorithm, code the following line:
 
 <code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreate(problem, myAlgorithmConfig.xml);</code>
 
