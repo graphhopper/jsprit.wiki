@@ -88,8 +88,8 @@ The following figure shows the various entry points for your implementation.
 Implement one or many listener(s) and register your implementation in the algorithm like that:
 <pre><code>IterationStartsListener iterationStartPrinter = new IterationStartsListener() {
 			
-         @Override
-	 public void informIterationStarts(int i, VehicleRoutingProblem problem, Collection<VehicleRoutingProblemSolution> solutions) {
+        @Override
+        public void informIterationStarts(int i, VehicleRoutingProblem problem, Collection<VehicleRoutingProblemSolution> solutions) {
               System.out.println("iteration " + i + " starts");
 	 }
 			
