@@ -38,12 +38,16 @@ VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.createAlgorithm(problem,m
 <pre><code>vra.setNuOfIterations(nOfIterations);</code></pre>
 
 #### Premature termination
-in xml-file:
 ##### Time
+xml
 <pre><code>&lt;prematureBreak basedOn="time"&gt;
     &lt;time&gt;2.&lt;time&gt;
 &lt;/prematureBreak&gt;
 </code></pre>
-
+in-code
+<pre><code>TimeTermination prematureTermination = new TimeTermination(2.);
+vra.setPrematureAlgorithmTermination(prematureTermination);
+vra.addListener(prematureTermination);
+</code></pre>
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
