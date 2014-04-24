@@ -57,6 +57,7 @@ xml
 &lt;/prematureBreak&gt;
 </code></pre>
 
+in-code
 <pre><code>vra.setPrematureAlgorithmTermination(new IterationWithoutImprovementTermination(200));
 </code></pre>
 
