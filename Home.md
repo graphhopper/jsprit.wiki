@@ -8,6 +8,9 @@ Setting up jsprit and the like.
 * [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
 * [Examples of classical and idealized VRP/TSP](https://github.com/jsprit/jsprit/wiki/Classical-Problems-Examples)
 
+## Walkthroughs
+* [Algorithm](https://github.com/jsprit/jsprit/wiki/Walkthrough---Algorithm)
+
 ## [Meta-Heuristic and its Configuration](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic-and-Configuration)
 
 Gives a basic description of the applied meta-heuristic and shows how to configure it.
