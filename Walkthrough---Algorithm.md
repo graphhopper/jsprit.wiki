@@ -85,6 +85,7 @@ The following figure shows the various entry points for your implementation.
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
 
+
 Implement one or many listener(s) and register your implementation in the algorithm like that:
 <pre><code>IterationStartsListener iterationStartPrinter = new IterationStartsListener() {
 			
@@ -96,5 +97,5 @@ Implement one or many listener(s) and register your implementation in the algori
 };
 vra.addListener(iterationStartPrinter);
 </code></pre>
-
-Note that - dependending on the listener - your implementation should be fast, otherwise it can significantly influence the performance of the algorithm.
+Note that the InsertionListener in turn is parent to InsertionStartsListener, InsertionEndsListener, JobInsertedListener, VehicleSwitchedListener.
+Note that - depending on the listener - your implementation should be fast, otherwise it can significantly influence the performance of the algorithm. 
