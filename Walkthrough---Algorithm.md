@@ -77,4 +77,9 @@ vra.setPrematureAlgorithmTermination(prematureTermination);
 vra.addListener(prematureTermination);
 </code></pre>
 
+##### Add initial solution
+<pre><code>vra.addInitialSolution(initialSolution);</code></pre>
+
+##### Add your own code, or listen to the algorithm
+
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
