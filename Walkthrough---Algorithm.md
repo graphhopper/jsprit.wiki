@@ -61,5 +61,11 @@ in-code
 <pre><code>vra.setPrematureAlgorithmTermination(new IterationWithoutImprovementTermination(200));
 </code></pre>
 
+##### Variation Coefficient
+xml
+&lt;prematureBreak basedOn="variationCoefficient"&gt;
+    &lt;threshold&gt;0.01&lt;/threshold&gt;
+    &lt;iterations&gt;50&lt;/iterations&gt;
+&lt;/prematureBreak&gt;
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
