@@ -34,6 +34,9 @@ xmlConfig.setProperty(searchStrategy + "(1).probability","0.5");
 VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.createAlgorithm(problem,myAlgorithmConfig);
 </code></pre>
 
+#### Search solution
+<pre><code>Collection&lt;VehicleRoutingProblemSolution&gt; solutions = vra.searchSolutions();</code></pre>
+
 #### Overwrite iterations in code
 <pre><code>vra.setNuOfIterations(nOfIterations);</code></pre>
 
