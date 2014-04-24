@@ -37,5 +37,9 @@ VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.createAlgorithm(problem,m
 #### Overwrite iterations in code
 <pre><code>vra.setNuOfIterations(nOfIterations);</code></pre>
 
+#### Premature termination
+in xml-file:
+
+
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
