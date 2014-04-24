@@ -8,7 +8,7 @@ If you just want to read a configured algorithm, code the following line:
 
 <pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreate(problem, myAlgorithmConfig.xml);</code></pre>
 
-The same algorithm can be configured in-code like this:
+The same algorithm can be configured in-code and read like this:
 
 <pre><code>AlgorithmConfig config = new AlgorithmConfig();
 XMLConfiguration xmlConfig = config.getXMLConfiguration();
