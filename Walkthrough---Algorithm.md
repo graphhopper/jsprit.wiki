@@ -45,9 +45,20 @@ xml
 &lt;/prematureBreak&gt;
 </code></pre>
 in-code
-<pre><code>TimeTermination prematureTermination = new TimeTermination(2.);
+<pre><code>TimeTermination prematureTermination = new TimeTermination(2.); //in seconds
 vra.setPrematureAlgorithmTermination(prematureTermination);
 vra.addListener(prematureTermination);
 </code></pre>
+##### Iterations
+
+xml
+<pre><code>&lt;prematureBreak basedOn="iterations"&gt;
+    &lt;iterations&gt;2.&lt;iterations&gt;
+&lt;/prematureBreak&gt;
+</code></pre>
+
+<pre><code>vra.setPrematureAlgorithmTermination(new IterationWithoutImprovementTermination(200));
+</code></pre>
+
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
