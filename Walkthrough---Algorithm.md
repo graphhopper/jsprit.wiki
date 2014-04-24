@@ -96,3 +96,5 @@ Implement one or many listener(s) and register your implementation in the algori
 };
 vra.addListener(iterationStartPrinter);
 </code></pre>
+
+Note that - dependending on the listener - your implementation should be fast, otherwise it can significantly influence the performance of the algorithm.
