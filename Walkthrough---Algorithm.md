@@ -110,8 +110,25 @@ By default, the sum of fixed and variable transportation costs are minimized. Th
 <pre><code>algorithmBuilder.setObjectiveFunction(objectiveFunction);
 </code></pre>
 
+Note that if you set your own objective function, your insertion heuristic should insert the jobs according this function. Therefore you need to find appropriate soft constraints to penalyze bad and/or reward good insertion moves.
+
 ##### Use default cost-calculators
 <pre><code>algorithmBuilder.addDefaultCostCalculators();
 </code></pre>
 
 ##### Add default (core) constraints and updater
+<pre><code>algorithmBuilder.addCoreConstraints();
+</code></pre>
+
+This basically adds capacity and time-window constraints.
+
+##### Add your own <code>core.algorithm.state.StateManager</code>
+<pre><code>algorithmBuilder.setStateManager(stateManager);
+</code></pre>
+
+
+##### Add your own <code>core.problem.constraint.ConstraintManager</code>
+<pre><code>algorithmBuilder.setStateAndConstraintManager(stateManager, constraintManager);
+</code></pre>
+
+If you want to add your own constraints you need to define your own stateManager as well.
