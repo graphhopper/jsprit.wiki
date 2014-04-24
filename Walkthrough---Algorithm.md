@@ -34,5 +34,8 @@ xmlConfig.setProperty(searchStrategy + "(1).probability","0.5");
 VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.createAlgorithm(problem,myAlgorithmConfig);
 </code></pre>
 
+#### Overwrite iterations in code
+<pre><code>vra.setNuOfIterations(nOfIterations);</code></pre>
+
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
