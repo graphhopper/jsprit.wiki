@@ -81,5 +81,18 @@ vra.addListener(prematureTermination);
 <pre><code>vra.addInitialSolution(initialSolution);</code></pre>
 
 ##### Add your own code, or listen to the algorithm
+The following figure shows the various entry points for your implementation.
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
+
+Implement one or many listener(s) and register your implementation in the algorithm like that:
+<pre><code>IterationStartsListener iterationStartPrinter = new IterationStartsListener() {
+			
+         @Override
+	 public void informIterationStarts(int i, VehicleRoutingProblem problem, Collection<VehicleRoutingProblemSolution> solutions) {
+              System.out.println("iteration " + i + " starts");
+	 }
+			
+};
+vra.addListener(iterationStartPrinter);
+</code></pre>
