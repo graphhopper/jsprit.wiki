@@ -85,7 +85,7 @@ The following figure shows the various entry points for your implementation.
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
 
-Note that the core.algorithm.recreate.listener.InsertionListener in turn is parent to InsertionStartsListener, InsertionEndsListener, JobInsertedListener and VehicleSwitchedListener.
+core.algorithm.recreate.listener.InsertionListener in turn is parent to InsertionStartsListener, InsertionEndsListener, JobInsertedListener and VehicleSwitchedListener.
 
 
 Implement one or many listener(s) and register your implementation in the algorithm like that:
