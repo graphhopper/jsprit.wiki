@@ -107,12 +107,11 @@ Note that - depending on the listener - your implementation should be fast, othe
 ##### Set custom objective function
 By default, the sum of fixed and variable transportation costs are minimized. Thus if you do not set your own objective, the algorithm grabs the costs-parameters you defined in core.problem.vehicle.VehicleTypeImpl.java and calculates total transportation costs accordingly. If you want to define your own, make it like this
 
-<pre><code>VehicleRoutingAlgorithmBuilder algorithmBuilder = new VehicleRoutingAlgorithmBuilder(problem, "myAlgorithmConfig.xml");
-algorithmBuilder.setObjectiveFunction(objectiveFunction);
+<pre><code>algorithmBuilder.setObjectiveFunction(objectiveFunction);
 </code></pre>
 
-##### Use default cost calculators
-<pre><code>VehicleRoutingAlgorithmBuilder algorithmBuilder = new VehicleRoutingAlgorithmBuilder(problem, "myAlgorithmConfig.xml");
-algorithmBuilder.setObjectiveFunction(objectiveFunction);
+##### Use default cost-calculators
+<pre><code>algorithmBuilder.addDefaultCostCalculators();
 </code></pre>
+
 ##### Add default (core) constraints and updater
