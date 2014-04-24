@@ -135,5 +135,5 @@ This basically adds capacity and time-window constraints.
 If you want to add your own constraints you need to define your own stateManager as well.
 
 ##### Build the algorithm
-<pre><code>algorithmBuilder.build();
+<pre><code>VehicleRoutingAlgorithm vra = algorithmBuilder.build();
 </code></pre>
