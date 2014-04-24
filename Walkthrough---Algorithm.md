@@ -19,7 +19,10 @@ xmlConfig.setProperty("strategy.memory", 1);
 String searchStrategy = "strategy.searchStrategies.searchStrategy";
 		
 xmlConfig.setProperty(searchStrategy + "(0).selector[@name]","selectBest");
-xmlConfig.setProperty(searchStrategy + "(0).acceptor[@name]","acceptNewRemoveWorst");
+xmlConfig.setProperty(searchStrategy + "(0).acceptor[@name]","schrimpfAcceptance");
+xmlConfig.setProperty(searchStrategy + "(0).acceptor.alpha","0.1");
+xmlConfig.setProperty(searchStrategy + "(0).acceptor.warmup","20");
+
 xmlConfig.setProperty(searchStrategy + "(0).modules.module(0)[@name]","ruin_and_recreate");
 xmlConfig.setProperty(searchStrategy + "(0).modules.module(0).ruin[@name]","randomRuin");
 xmlConfig.setProperty(searchStrategy + "(0).modules.module(0).ruin.share","0.3");
@@ -27,7 +30,7 @@ xmlConfig.setProperty(searchStrategy + "(0).modules.module(0).insertion[@name]",
 xmlConfig.setProperty(searchStrategy + "(0).probability","0.5");
 		
 xmlConfig.setProperty(searchStrategy + "(1).selector[@name]","selectBest");
-xmlConfig.setProperty(searchStrategy + "(1).acceptor[@name]","acceptNewRemoveWorst");
+xmlConfig.setProperty(searchStrategy + "(1).acceptor[@name]","schrimpfAcceptance");
 xmlConfig.setProperty(searchStrategy + "(1).modules.module(0)[@name]","ruin_and_recreate");
 xmlConfig.setProperty(searchStrategy + "(1).modules.module(0).ruin[@name]","radialRuin");
 xmlConfig.setProperty(searchStrategy + "(1).modules.module(0).ruin.share","0.15");
