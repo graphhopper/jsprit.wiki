@@ -2,7 +2,7 @@
  
 <pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreate(problem, myAlgorithmConfig.xml);</code></pre>
 
-### Configure algorithm in code and create it
+### Configure and create algorithm in code
 
 <pre><code>AlgorithmConfig myAlgorithmConfig = new AlgorithmConfig();
 XMLConfiguration xmlConfig = myAlgorithmConfig.getXMLConfiguration();
