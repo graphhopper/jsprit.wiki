@@ -102,7 +102,7 @@ vra.addListener(iterationStartPrinter);
 Note that - depending on the listener - your implementation should be fast, otherwise it can significantly influence the performance of the algorithm. 
 
 #### Customize your algorithm with <code>core.algorithm.VehicleRoutingAlgorithmBuilder</code>
-This is still only available in SNAPSHOT-
+This is only available in 1.2.1-SNAPSHOT yet.
 <pre><code>VehicleRoutingAlgorithmBuilder algorithmBuilder = new VehicleRoutingAlgorithmBuilder(problem, "myAlgorithmConfig.xml");</code></pre>
 
 The basic structure of the meta-heuristic is still configured in the xml-file (myAlgorithmConfig.xml) or in AlgorithmConfig.java. However, you can set your own objective function and define your own constraints.
