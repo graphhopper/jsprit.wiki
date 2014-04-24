@@ -63,9 +63,10 @@ in-code
 
 ##### Variation Coefficient
 xml
-&lt;prematureBreak basedOn="variationCoefficient"&gt;
+<pre><code>&lt;prematureBreak basedOn="variationCoefficient"&gt;
     &lt;threshold&gt;0.01&lt;/threshold&gt;
     &lt;iterations&gt;50&lt;/iterations&gt;
 &lt;/prematureBreak&gt;
+</code></pre>
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
