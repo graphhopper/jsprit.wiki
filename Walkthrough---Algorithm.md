@@ -77,10 +77,10 @@ vra.setPrematureAlgorithmTermination(prematureTermination);
 vra.addListener(prematureTermination);
 </code></pre>
 
-##### Add initial solution
+#### Add initial solution
 <pre><code>vra.addInitialSolution(initialSolution);</code></pre>
 
-##### Add your own code, or listen to the algorithm
+#### Add your own code, or listen to the algorithm
 The following figure shows the various entry points for your implementation.
 
 ![algorithmListeners](https://github.com/jsprit/misc-rep/raw/master/wiki-images/algorithm_v3.png)
@@ -100,3 +100,5 @@ Implement one or many listener(s) and register your implementation in the algori
 vra.addListener(iterationStartPrinter);
 </code></pre>
 Note that - depending on the listener - your implementation should be fast, otherwise it can significantly influence the performance of the algorithm. 
+
+#### Define your own objective function
