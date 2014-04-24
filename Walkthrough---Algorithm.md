@@ -101,7 +101,7 @@ vra.addListener(iterationStartPrinter);
 </code></pre>
 Note that - depending on the listener - your implementation should be fast, otherwise it can significantly influence the performance of the algorithm. 
 
-#### Customize your algorithm with core.algorithm.VehicleRoutingAlgorithmBuilder
+#### Customize your algorithm with <code>core.algorithm.VehicleRoutingAlgorithmBuilder</code>
 ##### Set custom objective function
 By default, the sum of fixed and variable transportation costs are minimized. Thus if you do not set your own objective, the algorithm grabs the costs-parameters you defined in core.problem.vehicle.VehicleTypeImpl.java and calculates total transportation costs accordingly. If you want to define another objective function, use <code>core.algorithm.VehicleRoutingAlgorithmBuilder</code> instead of the above static reader/factory.
 
