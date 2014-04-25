@@ -1,6 +1,8 @@
 #### Read and create algorithm from config-file
  
-<pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreate(problem, myAlgorithmConfig.xml);</code></pre>
+<pre><code>VehicleRoutingProblem problem = ...
+String myAlgorithmConfigXmlFilname = ...
+VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreate(problem, myAlgorithmConfigXmlFilename);</code></pre>
 
 #### Configure and create algorithm in code
 
