@@ -1,14 +1,14 @@
 #### Configure and create algorithm
 ##### Per xml
-The algorithm config building blocks can be described with the following figures:
+Structure of overall algorithm config:
 
 ![configBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config1.png)
 
-What is the structure of the overall search strategy?
+Structure of search strategy:
 
 ![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config2.png)
 
-How does the individual modules look like?
+Structure of modules:
 
 ![searchStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config3.png)
 
