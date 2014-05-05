@@ -30,30 +30,6 @@ The basic idea of the implemented recreation strategy is adopted from Schrimpf e
 #### Acceptance
 The acceptance function compares the generated solution with the current best solution. If the new solution has a certain quality in terms of how the function defines quality, the new solution becomes the current best solution. Here, the Schrimpf-Acceptance and a Greedy-Acceptance are implemented. However, implementing your own function is fairly straightforward.
 
-#### XML-Configuration
+##### Schrimpf-Acceptance
 
-The overall meta-heuristics can be extended by an arbitrary number of additional ruin and recreation strategies, and it can be configured via a xml-configuration file. Here you can find a typical [algo-config.xml](https://github.com/jsprit/jsprit/blob/master/jsprit-core/src/main/resources/schrimpf.xml). Copy this file locally to play with the algorithm config. 
-
-The algorithm config building blocks can be described with the following figures:
-
-![configBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config1.png)
-
-What is the structure of the overall search strategy?
-
-![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config2.png)
-
-How does the individual modules look like?
-
-![searchStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config3.png)
-
-Now that you know the algorithm config, discover the effects of a config-change - and thus different algorithm - for your own. Try out and change for example
-- the share of jobs to be removed,
-- the probability of search strategies or
-- even copy a searchStrategy and add it to the overall strategy such that you have three searchStrategies.
-If you try out the latter, note that you have to change the probabilities then. 
-
-If you have finnished modifying the algorithm-config, read and create the algorithm as follows:
-<pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/yourAlgorithmConfig.xml");
-</code></pre>
-
-
+##### Greedy-Accpetance
