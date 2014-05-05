@@ -1,10 +1,10 @@
 #### Configure and create algorithm
- 
+##### Per xml
 <pre><code>VehicleRoutingProblem problem = ...
 String myAlgorithmConfigXmlFilname = ...
 VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreate(problem, myAlgorithmConfigXmlFilename);</code></pre>
 
-#### Configure and create algorithm in code
+##### In code
 
 <pre><code>AlgorithmConfig myAlgorithmConfig = new AlgorithmConfig();
 XMLConfiguration xmlConfig = myAlgorithmConfig.getXMLConfiguration();
