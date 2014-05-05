@@ -11,9 +11,9 @@ Setting up jsprit and the like.
 ## Walkthroughs
 * [Algorithm](https://github.com/jsprit/jsprit/wiki/Walkthrough---Algorithm)
 
-## [Meta-Heuristic and its Configuration](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic-and-Configuration)
+## [Meta-Heuristic](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic)
 
-Gives a basic description of the applied meta-heuristic and shows how to configure it.
+Gives a basic description of the applied meta-heuristic.
 
 ## [Benchmarks](https://github.com/jsprit/jsprit/wiki/Benchmarks)
 
