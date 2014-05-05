@@ -28,8 +28,8 @@ String searchStrategy = "strategy.searchStrategies.searchStrategy";
 		
 xmlConfig.setProperty(searchStrategy + "(0).selector[@name]","selectBest");
 xmlConfig.setProperty(searchStrategy + "(0).acceptor[@name]","schrimpfAcceptance");
-xmlConfig.setProperty(searchStrategy + "(0).acceptor.alpha","0.1");
-xmlConfig.setProperty(searchStrategy + "(0).acceptor.warmup","20");
+xmlConfig.setProperty(searchStrategy + "(0).acceptor.alpha","0.4");
+xmlConfig.setProperty(searchStrategy + "(0).acceptor.warmup","100");
 
 xmlConfig.setProperty(searchStrategy + "(0).modules.module(0)[@name]","ruin_and_recreate");
 xmlConfig.setProperty(searchStrategy + "(0).modules.module(0).ruin[@name]","randomRuin");
