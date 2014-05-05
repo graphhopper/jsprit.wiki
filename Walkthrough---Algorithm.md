@@ -4,11 +4,11 @@ Structure of overall algorithm config:
 
 ![configBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config1.png)
 
-Structure of overall search strategy:
+Structure of overall (search) strategy:
 
 ![overallStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config2.png)
 
-Structure of modules:
+Structure of individual search strategies and modules:
 
 ![searchStrategyBuildingBlock](https://github.com/jsprit/misc-rep/raw/master/wiki-images/config3.png)
 
