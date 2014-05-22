@@ -1,7 +1,7 @@
 ### [Benchmark Capacitated VRP](https://github.com/jsprit/jsprit/wiki/Benchmark-CVRP)
 This benchmark is based on the instances defined by:
 
-<em>N.Christofides, A.Mingozzi, P.Toth and C.Sandi (eds) “Combinatorial optimization”, John Wiley, Chichester 1979.</em>
+<em>N. Christofides, A. Mingozzi, and P. Toth. The vehicle rout- ing problem. In N. Christofides, A. Mingozzi, P. Toth, and C. Sandi, editors, Combinatorial Optimization. John Wiley, Chichester, 1979.<em>
 
 ### [Benchmark Multiple Depot VRP](https://github.com/jsprit/jsprit/wiki/Benchmark-MDVRP)
 This benchmark is based on the instances defined by:
