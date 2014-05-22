@@ -1,6 +1,6 @@
 This benchmark is based on the instances defined by:
 
-<em>N. Christofides, A. Mingozzi, and P. Toth. The vehicle routing problem. In N. Christofides, A. Mingozzi, P. Toth, and C. Sandi, editors, Combinatorial Optimization. John Wiley, Chichester, 1979.</em> (instances taken from http://neo.lcc.uma.es/vrp/vrp-instances/capacitated-vrp-instances/ (2.07.2013)).
+<em>N. Christofides, A. Mingozzi, and P. Toth. The vehicle routing problem. In: N. Christofides, A. Mingozzi, P. Toth, and C. Sandi, Combinatorial Optimization. John Wiley, Chichester, 1979.</em> (instances taken from http://neo.lcc.uma.es/vrp/vrp-instances/capacitated-vrp-instances/ (2.07.2013)).
 
 All best-known solutions are collected from http://neo.lcc.uma.es/vrp/known-best-results/.
 
