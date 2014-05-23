@@ -34,14 +34,14 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <tr>
 <td align="center"></td>
 <td></td>
-<td>lr1</td>
+<td>lc2</td>
 <td></td>
-<td align="right">22.92</td>
-<td align="right">1220.81</td>
-<td align="right">12.0</td>
-<td align="right">0.1</td>
-<td align="right">0.08</td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrppd%5D%5Binst=lilim,lr1%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="right">44.97</td>
+<td align="right">589.86</td>
+<td align="right">3.0</td>
+<td align="right">0.12</td>
+<td align="right">0.0</td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrppd%5D%5Binst=lilim,lc2%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
 <td align="center"></td>
