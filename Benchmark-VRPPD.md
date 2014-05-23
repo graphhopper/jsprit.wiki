@@ -70,25 +70,13 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <tr>
 <td align="center"></td>
 <td></td>
-<td>RC1</td>
+<td>lrc2</td>
 <td></td>
-<td align="right">10.53</td>
-<td align="right">1457.57</td>
-<td align="right">13.03</td>
-<td align="right">5.3</td>
-<td align="right">1.53</td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,RC1%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
-</tr>
-<tr>
-<td align="center"></td>
-<td></td>
-<td>RC2</td>
-<td></td>
-<td align="right">7.55</td>
-<td align="right">1093.58</td>
-<td align="right">4.13</td>
-<td align="right">-2.29</td>
-<td align="right">0.88</td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,RC2%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="right">48.05</td>
+<td align="right">1137.97</td>
+<td align="right">3.48</td>
+<td align="right">0.43</td>
+<td align="right">0.23</td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrppd%5D%5Binst=lilim,lrc2%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table>
