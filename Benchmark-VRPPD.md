@@ -58,6 +58,18 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <tr>
 <td align="center"></td>
 <td></td>
+<td>lr2</td>
+<td></td>
+td align="right">82.51</td>
+<td align="right">970.37</td>
+<td align="right">2.85</td>
+<td align="right">-0.05</td>
+<td align="right">0.13</td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrppd%5D%5Binst=lilim,lr2%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td></td>
 <td>lrc1</td>
 <td></td>
 <td align="right">22.44</td>
