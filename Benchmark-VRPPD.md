@@ -22,14 +22,14 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <tr>
 <td align="center"><a href="https://github.com/jsprit/misc-rep/blob/master/algorithms/vrppd_algorithmConfig_extSearch.xml" target="_blank"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file"></a></td>
 <td>extensive search</td>
-<td>C1</td>
+<td>lc1</td>
 <td>3.2 GHz Intel Core i3</td>
-<td align="right">6.58</td>
-<td align="right">839.87</td>
-<td align="right">10.0</td>
-<td align="right">1.39</td>
-<td align="right">0.0</td>
-<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrptw%5D%5Binst=solomon,C1%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
+<td align="right">25.46</td>
+<td align="right">829.77</td>
+<td align="right">9.96</td>
+<td align="right">-5.07</td>
+<td align="right">0.29</td>
+<td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrppd%5D%5Binst=lilim,lc1%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 <tr>
 <td align="center"></td>
