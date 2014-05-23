@@ -21,7 +21,7 @@ This benchmark is based on the instances defined by:
 <em>Taillard ED (1999) A heuristic column generation method for heterogeneous fleet. RAIRO Rech
 Ope ́rationnelle 33:1–14</em>
 
-### [Benchmark VRP with pickups and deliveries](https://github.com/jsprit/jsprit/wiki/Benchmark-VRPH)
+### [Benchmark VRP with pickups and deliveries](https://github.com/jsprit/jsprit/wiki/Benchmark-VRPPD)
 This benchmark is based on the instances defined by:
 
 <em>Li, H.; Lim, A., "A metaheuristic for the pickup and delivery problem with time windows," Tools with Artificial Intelligence, Proceedings of the 13th International Conference on , vol., no., pp.160,167, 7-9 Nov 2001
