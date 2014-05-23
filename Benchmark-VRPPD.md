@@ -80,3 +80,10 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td align="center"><a href="https://github.com/jsprit/jsprit/wiki/Benchmark%5Bpblm=vrppd%5D%5Binst=lilim,lrc2%5D%5Balgo=extensive%5D"><img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/zoom.png" title="show detailed results"></a></td>
 </tr>
 </table>
+
+Loading and using one of the above algorithms is as simple as taking the following two steps: 
+
+1. Download config-file (open config-file in Browser (just click on config-icon), right click 'Raw' and save target as) and
+2. Code <code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(yourProblem,"yourPath/downloadedConfigFile.xml")</code>
+
+If you do not know yet how to set up a problem and run an algorithm, please visit <a href="https://github.com/jsprit/jsprit/wiki/Simple-Example">Simple Example</a>.
