@@ -20,3 +20,6 @@ This benchmark is based on the instances defined by:
 
 <em>Taillard ED (1999) A heuristic column generation method for heterogeneous fleet. RAIRO Rech
 Ope ́rationnelle 33:1–14</em>
+
+### [Benchmark VRP with pickups and deliveries](https://github.com/jsprit/jsprit/wiki/Benchmark-VRPH)
+This benchmark is based on the instances defined by:
