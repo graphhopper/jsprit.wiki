@@ -24,4 +24,5 @@ Ope ́rationnelle 33:1–14</em>
 ### [Benchmark VRP with pickups and deliveries](https://github.com/jsprit/jsprit/wiki/Benchmark-VRPH)
 This benchmark is based on the instances defined by:
 
-<em>Li H. and A. Lim (2001): A MetaHeuristic for the Pickup and Delivery Problem with Time Windows, In Proceedings of the 13th International Conference on Tools with Artificial Intelligence, Dallas, TX, USA, 2001.</em>
+<em>Li, H.; Lim, A., "A metaheuristic for the pickup and delivery problem with time windows," Tools with Artificial Intelligence, Proceedings of the 13th International Conference on , vol., no., pp.160,167, 7-9 Nov 2001
+doi: 10.1109/ICTAI.2001.974461</em>
