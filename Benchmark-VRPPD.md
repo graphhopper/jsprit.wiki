@@ -1,8 +1,9 @@
 This benchmark is based on the instances defined by:
 
-<em>Solomon, M. Marius (1987): Algorithms for the vehicle routing and scheduling problems with time window constraints, Operations Research, 1987, vol. 35, pp 254-265.</em>
+<em>Li, H.; Lim, A., "A metaheuristic for the pickup and delivery problem with time windows," Tools with Artificial Intelligence, Proceedings of the 13th International Conference on , vol., no., pp.160,167, 7-9 Nov 2001
+doi: 10.1109/ICTAI.2001.974461</em>
 
-Instances and best-known solutions are collected from http://www.sintef.no/Projectweb/TOP/VRPTW/Solomon-benchmark/100-customers/.
+Instances and best-known solutions are collected from http://www.sintef.no/Projectweb/TOP/PDPTW/Li--Lim-benchmark/.
 
 <table>
 <tr>
