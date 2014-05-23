@@ -60,7 +60,7 @@ Instances and best-known solutions are collected from http://www.sintef.no/Proje
 <td></td>
 <td>lr2</td>
 <td></td>
-td align="right">82.51</td>
+<td align="right">82.51</td>
 <td align="right">970.37</td>
 <td align="right">2.85</td>
 <td align="right">-0.05</td>
