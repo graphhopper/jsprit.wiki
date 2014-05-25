@@ -32,8 +32,8 @@ vraBuilder.addDefaultCostCalculators();
 StateManager stateManager = new StateManager(routingProblem.getTransportCosts());
 ConstraintManager constraintManager = new ConstraintManager(routingProblem, stateManager);
 constraintManager.addConstraint(customConstraint);
-
 vraBuilder.setStateAndConstraintManager(stateManager, constraintManager);
+
 VehicleRoutingAlgorithm vra = vraBuilder.build();
 </code></pre>
 
