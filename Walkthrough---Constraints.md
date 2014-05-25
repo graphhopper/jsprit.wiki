@@ -38,7 +38,7 @@ VehicleRoutingAlgorithm vra = vraBuilder.build();
 </code></pre>
 
 
-### Hard constraints
+## Hard constraints
 
 There are hard constraints at two different levels: at route and activity level.
 
