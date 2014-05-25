@@ -63,7 +63,7 @@ a specified route (<code>iContext.getRoute()</code>) as well as the vehicle
 that should be employed on that route (<code>iContext.getNewVehicle()</code>). 
 
 ####Example:
-Assume a vehicle with id="1" is not allowed to serve a job with id="job1" (since it is for example too big to access the customer location).
+Assume a vehicle with id="1" is not allowed to serve a job with id="job1" (since it is for example too big to access the customer location). Such a constraint can be easily defined as follows:
 
 <pre><code>final Job jobWithAccessConstraint = vrp.getJobs().get("job1");
 HardRouteStateLevelConstraint accessConstraint = new HardRouteStateLevelConstraint() {
