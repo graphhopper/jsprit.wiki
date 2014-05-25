@@ -1,4 +1,4 @@
-It is assumed that you know the basics of the ruin-and-recreate algorithm. In the recreation-step each
+It is assumed that you know the basics of the [applied algorithm](). In the recreation-step each
 removed job is re-inserted into the ruined solution again. To actually insert a job, the algorithm
 calculates its "best" insertion position. This implies also to check feasibility of the insertion step 
 which is in turn dependent on constraints (such as capacity constraints). 
