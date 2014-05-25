@@ -73,7 +73,7 @@ HardRouteStateLevelConstraint accessConstraint = new HardRouteStateLevelConstrai
         if(iContext.getNewVehicle().getId().equals("1")){
             /*
              * Note that if vehicleSwitches are not allowed, you are done with the first term iContext.getJob()==jobWithAccessConstraint.
-             * If not, you need to add the second term iContext.getRoute().getTourActivities().servesJob(jobWithAccessConstraint as well to
+             * If they are allowed, you need to add the second term iContext.getRoute().getTourActivities().servesJob(jobWithAccessConstraint as well to
              * prohibit the vehicle (id=1) to take over an existing route that already contains job1. 
              *  
              */
