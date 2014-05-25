@@ -42,7 +42,7 @@ VehicleRoutingAlgorithm vra = vraBuilder.build();
 
 There are hard constraints at two different levels: at route and activity level.
 
-A route is basically a sequence of activities. Each route has a Start and an End activity, and in between other activities of type TourActivity.
+A route is basically a sequence of activities. Each route has a start- and an end-activity, and in between other activities of type <code>core.problem.solution.route.activity.TourActivity</code>.
 
 ### core.problem.constraint.HardRouteLevelConstraint
 A HardRouteLevelConstraint indicates whether a specified job can be inserted into an existing route (along with a specified vehicle). To define it you need to implement the according interface and 
