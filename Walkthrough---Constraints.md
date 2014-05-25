@@ -6,7 +6,7 @@ jsprit knows hard and soft constraints. Whereas hard constraints must be met and
 are always fulfilled but uses penalties to express "good" and "bad" insertions. 
 
 jsprit comes with built-in or default constraints (such as capacity and time-window constraints) and allows you to add 
-custom constraints (you can also disable the default constraints). To add custom constraints use
+custom constraints. However, you can also disable the default constraints. To add custom constraints use
 <code>core.algorithm.VehicleRoutingAlgorithmBuilder</code> instead of creating and reading an algorithm through 
 <code>core.algorithm.io.VehicleRoutingAlgorithms</code>.
 
