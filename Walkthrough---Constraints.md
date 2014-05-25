@@ -71,12 +71,6 @@ HardRouteStateLevelConstraint accessConstraint = new HardRouteStateLevelConstrai
     @Override
     public boolean fulfilled(JobInsertionContext iContext) {
         if(iContext.getNewVehicle().getId().equals("1")){
-            /*
-             * Note that if vehicleSwitches are not allowed, you are done with the first term iContext.getJob()==jobWithAccessConstraint.
-             * If they are allowed, you need to add the second term iContext.getRoute().getTourActivities().servesJob(jobWithAccessConstraint as well to
-             * prohibit the vehicle (id=1) to take over an existing route that already contains job1. 
-             *  
-             */
             if(iContext.getJob()==jobWithAccessConstraint || iContext.getRoute().getTourActivities().servesJob(jobWithAccessConstraint)){
                 return false;
             }
@@ -88,6 +82,8 @@ HardRouteStateLevelConstraint accessConstraint = new HardRouteStateLevelConstrai
 		
 cManager.addConstraint(accessConstraint);
 </code></pre>
- 
+
+Note that if vehicleSwitches are not allowed, you are done with the first term <code>iContext.getJob()==jobWithAccessConstraint</code>. If they are allowed, you need to add the second term <code>iContext.getRoute().getTourActivities().servesJob(jobWithAccessConstraint</code> as well to prohibit the vehicle (id=1).  
+
 ### core.problem.constraint.HardActivityLevelConstraint
 to be documented ...
