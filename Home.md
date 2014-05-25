@@ -10,6 +10,7 @@ Setting up jsprit and the like.
 
 ## Walkthroughs
 * [Algorithm](https://github.com/jsprit/jsprit/wiki/Walkthrough---Algorithm)
+* [Constraints](https://github.com/jsprit/jsprit/wiki/Walkthrough---Constraints)
 
 ## [Meta-Heuristic](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic)
 
