@@ -45,9 +45,9 @@ There are hard constraints at two different levels: at route and activity level.
 A route is basically a sequence of activities. Each route has a start- and an end-activity, and in between other activities of type <code>core.problem.solution.route.activity.TourActivity</code>.
 
 ###<code>core.problem.constraint.HardRouteStateLevelConstraint</code>
-A HardRouteLevelConstraint indicates whether a specified job can be inserted into an existing route (along with a specified vehicle). To define it you need to implement the HardRouteLevelConstraint-interface:
+A HardRouteStateLevelConstraint indicates whether a specified job can be inserted into an existing route (along with a specified vehicle). To define it you need to implement the HardRouteStateLevelConstraint-interface:
 
-<pre><code>HardRouteLevelConstraint constraint = new HardRouteLevelConstraint(){
+<pre><code>HardRouteStateLevelConstraint constraint = new HardRouteStateLevelConstraint(){
 
     @Override
     public boolean fulfilled(JobInsertionContext iContext) {
