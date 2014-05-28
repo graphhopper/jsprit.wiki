@@ -1,5 +1,5 @@
 It is assumed that you know the basics of the [applied algorithm](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic). In the recreation-step each
-removed job is re-inserted into the ruined solution again. To actually insert a job, the algorithm
+removed job is re-inserted into the ruined solution again (one after another). To actually insert a job, the algorithm
 calculates its "best" insertion position. This implies also to check the feasibility of the insertion step 
 which is in turn dependent on constraints (such as capacity constraints). 
 jsprit knows hard and soft constraints. Whereas hard constraints must be met and cannot be broken, soft constraints
