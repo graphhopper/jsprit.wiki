@@ -60,8 +60,13 @@
 
 Running the algorithms is as simple as coding the following lines:
 
-<pre><code>VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
+<pre><code>VehicleRoutingTransportCostsMatrix.Builder matrixBuilder = VehicleRoutingTransportCostsMatrix.Builder.newInstance(false);
+new CostMatrixReader(matrixBuilder).read("Dima.xml");
+VehicleRoutingTransportCostsMatrix matrix = matrixBuilder.build();
+
+VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
 new VrpXMLReader(vrpBuilder).read("omd_withoutTW.xml");
+vrpBuilder.setRoutingCost(matrix);
 VehicleRoutingProblem vrp = vrpBuilder.build();
 		
 VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vrp, "rr_ta.xml");
