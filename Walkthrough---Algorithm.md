@@ -70,7 +70,7 @@ vra.addListener(prematureTermination);
 
 xml
 <pre><code>&lt;prematureBreak basedOn="iterations"&gt;
-    &lt;iterations&gt;200&lt;iterations&gt;
+    &lt;iterations&gt;200&lt;/iterations&gt;
 &lt;/prematureBreak&gt;
 </code></pre>
 
