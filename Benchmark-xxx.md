@@ -1,4 +1,3 @@
-
 <table><tr>
 <th>algorithm</th>
 <th>runs</th>
@@ -8,9 +7,9 @@
 <th></th>
 <th></th>
 <th></th>
-<th>best</th>
-<th>avg</th>
-<th>worst</th>
+<th>best [in m]</th>
+<th>avg [in m]</th>
+<th>worst [in m]</th>
 <th>stdev</th>
 <th>best</th>
 <th>avg</th>
