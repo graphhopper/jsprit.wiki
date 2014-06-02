@@ -58,7 +58,7 @@ VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.createAlgorithm(problem,m
 ##### Time
 xml
 <pre><code>&lt;prematureBreak basedOn="time"&gt;
-    &lt;time&gt;2.&lt;time&gt;
+    &lt;time&gt;2.&lt;/time&gt;
 &lt;/prematureBreak&gt;
 </code></pre>
 in-code
