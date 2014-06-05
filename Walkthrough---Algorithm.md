@@ -154,3 +154,34 @@ If you want to add your own constraints you need to define your own stateManager
 ##### Build the algorithm
 <pre><code>VehicleRoutingAlgorithm vra = algorithmBuilder.build();
 </code></pre>
+
+Note that 
+
+<pre><code>VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(routingProblem, "yourAlgorithmConfig");
+</code></pre>
+
+is equivalent to 
+
+<pre><code>VehicleRoutingAlgorithmBuilder vraBuilder = new VehicleRoutingAlgorithmBuilder(routingProblem, "yourAlgorithmConfig");
+vraBuilder.addCoreConstraints();
+vraBuilder.addDefaultCostCalculators();
+VehicleRoutingAlgorithm vra = vraBuilder.build();
+</code></pre>
+
+which is in turn equivalent to 
+
+<pre><code>VehicleRoutingAlgorithmBuilder vraBuilder = new VehicleRoutingAlgorithmBuilder(routingProblem, "yourAlgorithmConfig");
+
+StateManager stateManager = new StateManager(problem.getTransportCosts());
+stateManager.updateLoadStates();
+stateManager.updateTimeWindowStates();
+
+ConstraintManager constraintManager = new ConstraintManager(problem, stateManager);
+constraintManager.addLoadConstraint();
+constraintManager.addTimeWindowConstraint();
+
+vraBuilder.setStateAndConstraintManager(stateManager, constraintManager);
+
+vraBuilder.addDefaultCostCalculators();
+VehicleRoutingAlgorithm vra = vraBuilder.build();
+</code></pre>
