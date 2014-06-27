@@ -3,6 +3,8 @@
 - [jfreechart](http://www.jfree.org/jfreechart/) (v1.0.14)
 - [graphstream](http://graphstream-project.org) (v1.2)
 
+and their corresponding dependencies.
+
 ### [analysis-release binaries](https://github.com/jsprit/mvn-rep/tree/master/releases/jsprit/jsprit-analysis)
 
 ### Installation
