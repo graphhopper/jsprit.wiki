@@ -3,7 +3,7 @@
 - [jfreechart](http://www.jfree.org/jfreechart/) (v1.0.14)
 - [graphstream](http://graphstream-project.org) (v1.2)
 
-## [analysis-release binaries]()
+### [analysis-release binaries]()
 
 ### Installation
 <pre><code>&lt;dependency&gt;
