@@ -12,7 +12,7 @@ jsprit-core depends on the following artifacts and their dependencies. If you do
 
 ### jsprit release-artifacts
 
-[jsprit-jars]()
+[jsprit-jars](https://github.com/jsprit/mvn-rep/tree/master/releases/jsprit/jsprit-core)
 
 ### Installation
 <pre><code>&lt;dependency&gt;
