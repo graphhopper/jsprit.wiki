@@ -5,6 +5,7 @@ jsprit-core depends on the following artifacts and their dependencies. If you do
 - [commons-math](http://commons.apache.org/proper/commons-math/) (v2.2)
 - [commons-configurations](http://commons.apache.org/proper/commons-configuration/) (v1.9)
 - [commons-lang](http://commons.apache.org/proper/commons-lang/download_lang.cgi) (v2.6)
+- [commons-logging](http://commons.apache.org/proper/commons-logging/download_logging.cgi) (v1.1.1)
 - [xerces](http://xerces.apache.org/) (v2.4.0)
 - [junit](http://junit.org/) (v4.10)[scope: test]
 - [mockito](http://code.google.com/p/mockito/) (v1.9.5)[scope: test]
