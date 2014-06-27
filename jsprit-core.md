@@ -1,5 +1,5 @@
 ### Dependencies
-jsprit-core depends on the following artifacts and their dependencies. If you do not use Maven managing your dependencies, you need to put these jars into your project's classpath. Note that you do not need junit and mockito to get jsprit up and running.
+jsprit-core depends on the following artifacts and their dependencies. If you do not use Maven managing your dependencies, you need to put these jars into your project's classpath. Note that you do not need <em>junit</em> and <em>mockito</em> to get jsprit up and running.
 
 - [log4j](http://logging.apache.org/log4j/2.x/) (v1.2.15)
 - [commons-math](http://commons.apache.org/proper/commons-math/) (v2.2)
