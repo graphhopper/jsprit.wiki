@@ -10,7 +10,7 @@ jsprit-core depends on the following artifacts and their dependencies. If you do
 - [junit](http://junit.org/) (v4.10)[scope: test]
 - [mockito](http://code.google.com/p/mockito/) (v1.9.5)[scope: test]
 
-### jsprit release-artifacts
+### jsprit-core artifacts
 
 [jsprit-jars](https://github.com/jsprit/mvn-rep/tree/master/releases/jsprit/jsprit-core)
 
