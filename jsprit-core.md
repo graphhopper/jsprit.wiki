@@ -27,6 +27,13 @@ The following dependencies are required to compile and run the jsprit.
 <td>jar</th>
 <td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
 </tr>
+<tr>
+<td>org.apache.commons</th>
+<td><a href="http://commons.apache.org/proper/commons-configuration/">commons-configurations</a></th>
+<td>1.9</th>
+<td>jar</th>
+<td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
+</tr>
 </table> 
 
 #### test
@@ -44,7 +51,7 @@ The following dependencies are required to compile and run the jsprit's unit tes
 </table>
 
 
-- [commons-math](http://commons.apache.org/proper/commons-math/) (v2.2)
+
 - [commons-configurations](http://commons.apache.org/proper/commons-configuration/) (v1.9)
 - [commons-lang](http://commons.apache.org/proper/commons-lang/download_lang.cgi) (v2.6)
 - [commons-logging](http://commons.apache.org/proper/commons-logging/download_logging.cgi) (v1.1.1)
