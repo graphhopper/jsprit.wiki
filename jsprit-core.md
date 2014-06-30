@@ -70,6 +70,13 @@ The following dependencies are required to compile and run the jsprit's unit tes
 <th>type</th>
 <th>license</th>
 </tr>
+<tr>
+<td>junit</th>
+<td><a href="http://junit.org/">junit</a></th>
+<td>4.10</th>
+<td>jar</th>
+<td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
+</tr>
 </table>
 
 - [junit](http://junit.org/) (v4.10)[scope: test]
