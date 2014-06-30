@@ -36,7 +36,7 @@ The following dependencies are required to compile and run the jsprit.
 </tr>
 <tr>
 <td>org.apache.commons</th>
-<td><a href="http://commons.apache.org/proper/commons-lang/">commons-lang</a></th>
+<td><a href="http://commons.apache.org/proper/commons-lang/">commons-lang2</a></th>
 <td>2.6</th>
 <td>jar</th>
 <td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
