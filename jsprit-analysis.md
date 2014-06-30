@@ -4,8 +4,6 @@
 - [graphstream gs-core](http://graphstream-project.org/download/) (v1.2)
 - [graphstream gs-ui](http://graphstream-project.org/download/) (v1.2)
 
-and their corresponding dependencies.
-
 ### [analysis-release binaries](https://github.com/jsprit/mvn-rep/tree/master/releases/jsprit/jsprit-analysis)
 
 ### Installation
