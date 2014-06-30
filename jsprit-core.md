@@ -1,7 +1,7 @@
 ### Dependencies
 jsprit-core depends on the following artifacts and their dependencies. If you do not use Maven managing your dependencies, you need to put these jars into your project's classpath. 
 
-##### compile
+#### compile
 
 The following dependencies are required to compile and run the jsprit.
 
