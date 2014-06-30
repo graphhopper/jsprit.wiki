@@ -14,4 +14,4 @@
 &lt;/dependency&gt;
 </code></pre>
 
-See also [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started).### Dependencies
+See also [Getting Started](https://github.com/jsprit/jsprit/wiki/Getting-Started).
