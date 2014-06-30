@@ -15,7 +15,7 @@ The following dependencies are required to compile and run the jsprit.
 </tr>
 <tr>
 <td>log4j</th>
-<td>[log4j](http://logging.apache.org/log4j/2.x/)</th>
+<td><a href="http://logging.apache.org/log4j/2.x/">log4j</a></th>
 <td>1.2.15</th>
 <td>jar</th>
 <td>license</th>
