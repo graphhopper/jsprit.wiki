@@ -21,8 +21,8 @@ The following dependencies are required to compile and run the jsprit.
 <td><a href="http://logging.apache.org/log4j/2.x/license.html">Apache Software License, Version 2.0</a></th>
 </tr>
 <tr>
-<td>commons-math</th>
-<td><a href="http://commons.apache.org/proper/commons-math/">commons-math</a></th>
+<td>org.apache.commons</th>
+<td><a href="http://commons.apache.org/proper/commons-math2/">commons-math</a></th>
 <td>2.2</th>
 <td>jar</th>
 <td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
