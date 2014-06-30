@@ -3,7 +3,7 @@ jsprit-core depends on the following artifacts and their dependencies. If you do
 
 #### compile
 
-The following dependencies are required to compile and run the jsprit.
+The following dependencies are required to compile and run jsprit.
 
 <table>
 <tr>
@@ -60,7 +60,7 @@ The following dependencies are required to compile and run the jsprit.
 
 #### test
 
-The following dependencies are required to compile and run the jsprit's unit tests.
+The following dependencies are required to compile and run jsprit's unit tests.
 
 <table>
 <tr>
