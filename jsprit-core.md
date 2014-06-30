@@ -48,13 +48,7 @@ The following dependencies are required to compile and run the jsprit.
 <td>jar</th>
 <td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
 </tr>
-<tr>
-<td>commons-logging</th>
-<td><a href="http://commons.apache.org/proper/commons-logging/">commons-logging</a></th>
-<td>1.1.1</th>
-<td>jar</th>
-<td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
-</tr>
+
 </table> 
 
 - [xerces](http://xerces.apache.org/) (v2.4.0)
