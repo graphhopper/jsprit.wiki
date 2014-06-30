@@ -75,7 +75,7 @@ The following dependencies are required to compile and run the jsprit's unit tes
 <td><a href="http://junit.org/">junit</a></th>
 <td>4.10</th>
 <td>jar</th>
-<td><a href="http://www.apache.org/licenses/">Eclipse Public License - v 1.0
+<td><a href="https://github.com/junit-team/junit/blob/master/LICENSE-junit.txt">Eclipse Public License - v 1.0
 </a></th>
 </tr>
 </table>
