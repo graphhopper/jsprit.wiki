@@ -3,6 +3,8 @@ jsprit-core depends on the following artifacts and their dependencies. If you do
 
 ##### compile
 
+The following dependencies are required to compile and run the jsprit.
+
 <table>
 <tr>
 <th>groupId</th>
@@ -12,6 +14,20 @@ jsprit-core depends on the following artifacts and their dependencies. If you do
 <th>license</th>
 </tr>
 </table> 
+
+#### test
+
+The following dependencies are required to compile and run the jsprit's unit tests.
+
+<table>
+<tr>
+<th>groupId</th>
+<th>artifactId</th>
+<th>version</th>
+<th>type</th>
+<th>license</th>
+</tr>
+</table>
 
 
 - [log4j](http://logging.apache.org/log4j/2.x/) (v1.2.15)
