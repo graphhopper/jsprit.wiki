@@ -48,10 +48,15 @@ The following dependencies are required to compile and run the jsprit.
 <td>jar</th>
 <td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
 </tr>
+<tr>
+<td>xerces</th>
+<td><a href="http://xerces.apache.org/">xerces</a></th>
+<td>2.4.0</th>
+<td>jar</th>
+<td><a href="http://www.apache.org/licenses/">Apache Software License, Version 2.0</a></th>
+</tr>
 
 </table> 
-
-- [xerces](http://xerces.apache.org/) (v2.4.0)
 
 #### test
 
