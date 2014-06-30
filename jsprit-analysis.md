@@ -6,7 +6,7 @@
 
 ### [analysis-release binaries](https://github.com/jsprit/mvn-rep/tree/master/releases/jsprit/jsprit-analysis)
 
-### Installation
+### Maven Installation
 <pre><code>&lt;dependency&gt;
    &lt;groupId&gt;jsprit&lt;/groupId&gt;
    &lt;artifactId&gt;jsprit-analysis&lt;/artifactId&gt;
