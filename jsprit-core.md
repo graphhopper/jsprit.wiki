@@ -88,10 +88,6 @@ The following dependencies are required to compile and run the jsprit's unit tes
 </tr>
 </table>
 
-- [mockito](http://code.google.com/p/mockito/) (v1.9.5)[scope: test]
-
-
-
 ### [jsprit-core bins](https://github.com/jsprit/mvn-rep/tree/master/releases/jsprit/jsprit-core)
 
 ### Maven Installation
