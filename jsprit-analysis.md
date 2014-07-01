@@ -16,20 +16,6 @@ The following dependencies are required to compile and run jsprit.
 
 </table> 
 
-#### test
-
-The following dependencies are required to compile and run jsprit's unit tests.
-
-<table>
-<tr>
-<th>groupId</th>
-<th>artifactId</th>
-<th>version</th>
-<th>type</th>
-<th>license</th>
-</tr>
-</table>
-
 #### provided
 
 The following dependencies are required to compile and run jsprit's unit tests.
