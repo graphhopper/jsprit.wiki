@@ -43,7 +43,7 @@ The following dependencies are required to compile and run jsprit's unit tests.
 <th>license</th>
 </tr>
 <tr>
-<td>jsprit-core</td>
+<td>jsprit</td>
 <td>jsprit-core</td>
 <td>{version}</td>
 <td>jar</td>
