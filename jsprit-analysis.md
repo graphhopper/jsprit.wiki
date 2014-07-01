@@ -1,4 +1,35 @@
 ### Dependencies 
+
+#### compile
+
+The following dependencies are required to compile and run jsprit.
+
+<table>
+<tr>
+<th>groupId</th>
+<th>artifactId</th>
+<th>version</th>
+<th>type</th>
+<th>license</th>
+</tr>
+
+</table> 
+
+#### test
+
+The following dependencies are required to compile and run jsprit's unit tests.
+
+<table>
+<tr>
+<th>groupId</th>
+<th>artifactId</th>
+<th>version</th>
+<th>type</th>
+<th>license</th>
+</tr>
+</table>
+
+
 - jsprit-core [scope: provided]
 - [jfreechart](http://www.jfree.org/jfreechart/) (v1.0.14) - its dependencies can be downloaded along with jfreechart -
 - [graphstream gs-core](http://graphstream-project.org/download/) (v1.2)
