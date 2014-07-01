@@ -47,7 +47,7 @@ The following dependencies are required to compile and run jsprit's unit tests.
 <td>jsprit-core</td>
 <td>{version}</td>
 <td>jar</td>
-<td>LGPLv3</td>
+<td><a href="https://github.com/jsprit/jsprit/blob/master/license.txt">LGPLv3</a></td>
 </tr>
 </table>
 
