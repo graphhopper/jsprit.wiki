@@ -18,7 +18,7 @@ The following dependencies are required to compile and run jsprit.
 <td><a href="http://www.jfree.org/jfreechart/">jfreechart</a></td>
 <td>1.0.14</td>
 <td>jar</td>
-<td><a href="http://www.jfree.org/jfreechart/">LGPLv3</a></td>
+<td><a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">LGPLv2</a></td>
 </tr>
 <tr>
 <td>graphstream</td>
