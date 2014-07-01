@@ -1,4 +1,5 @@
 ### Dependencies 
+jsprit-analysis depends on the following artifacts and their dependencies. If you do not use Maven managing your dependencies, you need to put these jars into your project's classpath.
 
 #### compile
 
