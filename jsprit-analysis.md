@@ -36,9 +36,11 @@ The following dependencies are required to compile and run jsprit.
 </tr>
 </table> 
 
+Note that jfreechart's dependencies can be downloaded along with jfreechart.
+
 #### provided
 
-The following dependencies are required to compile and run jsprit's unit tests.
+The following dependencies are required to compile and run jsprit 's unit tests.
 
 <table>
 <tr>
