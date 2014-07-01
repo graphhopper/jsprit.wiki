@@ -59,11 +59,6 @@ The following dependencies are required to compile and run jsprit but is provide
 </tr>
 </table>
 
-
-- [jfreechart](http://www.jfree.org/jfreechart/) (v1.0.14) - its dependencies can be downloaded along with jfreechart -
-- [graphstream gs-core](http://graphstream-project.org/download/) (v1.2)
-- [graphstream gs-ui](http://graphstream-project.org/download/) (v1.2)
-
 ### [analysis-release binaries](https://github.com/jsprit/mvn-rep/tree/master/releases/jsprit/jsprit-analysis)
 
 ### Maven Installation
