@@ -1,3 +1,5 @@
+jsprit requires the Java 2 platform (JDK version 1.6.0 or later). 
+
 jsprit is a multi-module project and consists of:
 - jsprit-core
 - jsprit-analysis
