@@ -85,4 +85,4 @@ constraintManager.addConstraint(accessConstraint);
 <strong>Note</strong> that if vehicleSwitches are not allowed, you are done with the first term <code>iContext.getJob()==jobWithAccessConstraint</code> in the above if-clause. If they are, you need to add the second term <code>iContext.getRoute().getTourActivities().servesJob(jobWithAccessConstraint</code> as well to prohibit the vehicle (id=1) to take over a route that already contains job1.  
 
 ### core.problem.constraint.HardActivityLevelConstraint
-to be documented ...
+to be documented ... (as long as it is not yet documented it might be helpful to see how the backhaul constraint is implement - )
