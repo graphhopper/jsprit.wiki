@@ -36,7 +36,7 @@ The following dependencies are required to compile and run jsprit.
 </tr>
 </table> 
 
-Note that jfreechart's dependencies can be downloaded along with jfreechart.
+Note that jfreechart's dependencies can be downloaded along with jfreechart. Put them into your classpath as well.
 
 #### provided
 
