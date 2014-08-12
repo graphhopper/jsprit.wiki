@@ -35,3 +35,7 @@ If you want to contribute to jsprit (which would be great), fork the project and
 ## [Roadmap](https://github.com/jsprit/jsprit/issues/milestones)
 
 Shows current/future developments. 
+
+## [Acknowledgement](https://github.com/jsprit/jsprit/issues/acknowledgement)
+
+Sponsors/Acknowledgement/Testimonials
