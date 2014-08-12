@@ -36,6 +36,6 @@ If you want to contribute to jsprit (which would be great), fork the project and
 
 Shows current/future developments. 
 
-## [Acknowledgement](https://github.com/jsprit/jsprit/issues/acknowledgement)
+## [Acknowledgement](https://github.com/jsprit/jsprit/wiki/Acknowledgement)
 
 Sponsors/Acknowledgement/Testimonials
