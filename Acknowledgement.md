@@ -1,4 +1,4 @@
-<img src="https://github.com/jsprit/misc-rep/raw/master/wiki-images/xml-file-24.png" title="config-file">
+<img src="http://www.yourkit.com/images/yk_logo.png" title="YourKit">
 YourKit supports jsprit project with its full-featured Java Profiler.
 YourKit, LLC is the creator of innovative and intelligent tools for profiling
 Java and .NET applications. Take a look at YourKit's leading software products:
