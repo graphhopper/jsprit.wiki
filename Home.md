@@ -39,3 +39,16 @@ Shows current/future developments.
 ## [Acknowledgement](https://github.com/jsprit/jsprit/wiki/Acknowledgement)
 
 Sponsors/Acknowledgement/Testimonials
+
+##Contact
+
+####Mailing List: 
+In the [mailing list](https://groups.google.com/group/jsprit-mailing-list) you can discuss jsprit related issues and you will probably get answers to your questions.
+
+####Issue Tracker:
+For bugs, feature requests or similar use the [issue tracker](https://github.com/jsprit/jsprit/issues).
+
+####Email: 
+If you cannot get help in the mailing list or you just do not want to discuss your topic publicly, send an email to:
+
+info@jspr.it
