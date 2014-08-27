@@ -64,4 +64,4 @@ Plot the solution now to analyse how it looks like:
 
 It looks like [this](https://github.com/jsprit/misc-rep/raw/master/wiki-images/solomon_C101_solution.png).
 
-Get the entire code of this example [here](https://github.com/jsprit/jsprit/blob/master/jsprit-examples/src/main/java/jsprit/examples/SolomonExample.java).
+Get the entire code of this example [here](https://github.com/jsprit/jsprit/blob/v1.3.1/jsprit-examples/src/main/java/jsprit/examples/SolomonExample.java).
