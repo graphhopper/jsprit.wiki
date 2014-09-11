@@ -16,14 +16,14 @@ The following dependencies are required to compile and run jsprit.
 <tr>
 <td>org.apache.logging.log4j</th>
 <td><a href="http://logging.apache.org/log4j/2.x/">log4j-api</a></th>
-<td>2.0.2</th>
+<td>2.0</th>
 <td>jar</th>
 <td><a href="http://logging.apache.org/log4j/2.x/license.html">Apache Software License, Version 2.0</a></th>
 </tr>
 <tr>
 <td>org.apache.logging.log4j</th>
 <td><a href="http://logging.apache.org/log4j/2.x/">log4j-core</a></th>
-<td>2.0.2</th>
+<td>2.0</th>
 <td>jar</th>
 <td><a href="http://logging.apache.org/log4j/2.x/license.html">Apache Software License, Version 2.0</a></th>
 </tr>
