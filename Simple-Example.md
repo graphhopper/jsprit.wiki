@@ -28,7 +28,7 @@ VehicleType vehicleType = vehicleTypeBuilder.build();
 VehicleImpl.Builder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
 vehicleBuilder.setStartLocationCoordinate(Coordinate.newInstance(10, 10));
 vehicleBuilder.setType(vehicleType); 
-Vehicle vehicle = vehicleBuilder.build();
+VehicleImpl vehicle = vehicleBuilder.build();
 </code></pre>
 
 Second, define the deliveries as services. Make sure their size dimensions are in line with your vehicle capacity dimensions (thus here the weight-index is made final and also used to define services).
