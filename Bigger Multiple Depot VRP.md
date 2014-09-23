@@ -61,7 +61,7 @@ for(Coordinate depotCoord : Arrays.asList(firstDepotCoord,second)){
 }
 </code></pre>
 
-If you then build the problem, and define and run an algorithm like this:
+Build the problem, and define and run an algorithm like this:
 <pre><code>
 /*
  * define problem with finite fleet
