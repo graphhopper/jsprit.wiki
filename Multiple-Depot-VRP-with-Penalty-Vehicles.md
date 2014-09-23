@@ -1,7 +1,6 @@
 This example covers:
 - defining and creating different 'depots', vehicles and their types
 - defining a problem with finite fleet-size
-- adding penalty-vehicles to allow invalid solutions temporarily
 - reading and creating an algorithm
 - plotting the solution
 
@@ -80,23 +79,6 @@ VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vr
 Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 </code></pre>
 
-you will end up with an IllegalStateException (see below) basically indicating that your fleet is too tight and no valid solution can be found.
-<pre><samp>2013-06-18 12:26:36,664  INFO VehicleRoutingAlgorithm:123 algorithm starts
-2013-06-18 12:26:36,665  INFO CreateInitialSolution:69 create initial solution.
-Exception in thread "main" java.lang.IllegalStateException: given the vehicles, could not insert job
-	[id=231][locationId=231][coord=[x=-72.0][y=-87.0]][size=14][serviceTime=0.0][timeWindow=[start=0.0][end=1.7976931348623157E308]]
-	this might have the following reasons:
-	- no vehicle has the capacity to transport the job [check whether there is at least one vehicle that is capable to transport the job]
-	- the time-window cannot be met, even in a commuter tour the time-window is missed [check whether it is possible to reach the time-window on the shortest path or make hard time-windows soft]
-	- if you deal with finite vehicles, and the available vehicles are already fully employed, no vehicle can be found anymore to transport the job [add penalty-vehicles]
-</samp></pre>
-
-To avoid this, just give your algorithm some space to search for a valid solution by allowing invalid solutions temporarily. Just add the following line before you build the problem.
-
-<pre><code>vrpBuilder.addPenaltyVehicles(3, 50);
-</code></pre>
-
-This adds penalty vehicles with 3 times higher variable transport costs and additional fixed costs of 50.
 The problem will be looking like this:
 
 ![p08](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem08.png)
