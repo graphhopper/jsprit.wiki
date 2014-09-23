@@ -24,7 +24,7 @@ The bullet points show you what the respective example covers.
 - defining depots, vehicles and their types
 - dealing with finite fleet size
 
-##### [Bigger Multiple Depot VRP](https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP-with-Penalty-Vehicles)
+##### [Bigger Multiple Depot VRP](https://github.com/jsprit/jsprit/wiki/Bigger-Multiple-Depot-VRP)
 
 #### [VRP with time windows](https://github.com/jsprit/jsprit/wiki/VRP-with-time-windows-example)
 - defining and creating vehicles and their types
