@@ -87,4 +87,4 @@ Running <a href="https://github.com/jsprit/jsprit/blob/master/jsprit-examples/in
 
 ![solution_p08](https://github.com/jsprit/misc-rep/raw/master/wiki-images/p08_solution.png)
 
-You can find the entire code <a href="https://github.com/jsprit/jsprit/blob/v1.3.1/jsprit-examples/src/main/java/jsprit/examples/MultipleDepotExampleWithPenaltyVehicles.java" target="_blank">here</a>.
+You can find the entire code <a href="https://github.com/jsprit/jsprit/blob/v1.4/jsprit-examples/src/main/java/jsprit/examples/MultipleDepotExampleWithPenaltyVehicles.java" target="_blank">here</a>.
