@@ -76,7 +76,9 @@ VehicleRoutingProblem vrp = vrpBuilder.build();
 </code></pre>
 
 Plot it, to see how it looks like.
-<pre><code>SolutionPlotter.plotVrpAsPNG(vrp, "output/problem01.png", "p01");</code></pre>
+<pre><code>Plotter plotter = new Plotter(vrp);
+plotter.plot("output/problem01.png", "p01");
+</code></pre>
 
 It looks like this:
 ![p01](https://github.com/jsprit/misc-rep/raw/master/wiki-images/problem01.png)
