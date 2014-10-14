@@ -4,17 +4,17 @@ To use all modules (without jsprit-examples), make sure you added the following 
   &lt;dependency&gt;
     &lt;groupId&gt;jsprit&lt;/groupId&gt;
     &lt;artifactId&gt;jsprit-core&lt;/artifactId&gt;
-    &lt;version&gt;1.4.1&lt;/version&gt;
+    &lt;version&gt;1.4.2&lt;/version&gt;
   &lt;/dependency&gt;
   &lt;dependency&gt;
     &lt;groupId&gt;jsprit&lt;/groupId&gt;
     &lt;artifactId&gt;jsprit-analysis&lt;/artifactId&gt;
-    &lt;version&gt;1.4.1&lt;/version&gt;
+    &lt;version&gt;1.4.2&lt;/version&gt;
   &lt;/dependency&gt;
   &lt;dependency&gt;
     &lt;groupId&gt;jsprit&lt;/groupId&gt;
     &lt;artifactId&gt;jsprit-instances&lt;/artifactId&gt;
-    &lt;version&gt;1.4.1&lt;/version&gt;
+    &lt;version&gt;1.4.2&lt;/version&gt;
   &lt;/dependency&gt;
 &lt;/dependencies&gt; &lt;!-- add this, if you don't have any dependency definitions yet --&gt;
 
