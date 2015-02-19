@@ -12,7 +12,7 @@ The idea of the meta-heuristic that is applied to solve the various vehicle rout
 * it can generate whole new neighborhood structures,
 * the number of search strategies can be kept low and thus 
 * it is appealing simple in structure and comparably easy to understand and 
-* there is a clear distinction between these two steps which - the author thinks - makes constraint checking simpler.
+* there is a clear distinction between ruin and recreate which - the author thinks - makes constraint checking simpler.
 
 
 #### Ruin
