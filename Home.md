@@ -8,7 +8,6 @@ Setting up jsprit and the like.
 
 * [Simple Example](https://github.com/jsprit/jsprit/wiki/Simple-Example) 
 * [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
-* [Examples of classical and idealized VRP/TSP](https://github.com/jsprit/jsprit/wiki/Classical-Problems-Examples)
 
 ## Walkthroughs
 * [Algorithm](https://github.com/jsprit/jsprit/wiki/Walkthrough---Algorithm)
