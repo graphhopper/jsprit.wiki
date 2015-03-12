@@ -9,10 +9,6 @@ Setting up jsprit and the like.
 * [Simple Example](https://github.com/jsprit/jsprit/wiki/Simple-Example) 
 * [More Examples](https://github.com/jsprit/jsprit/wiki/More-Examples)
 
-## Walkthroughs
-* [Algorithm](https://github.com/jsprit/jsprit/wiki/Walkthrough---Algorithm)
-* [Constraints](https://github.com/jsprit/jsprit/wiki/Walkthrough---Constraints)
-
 ## [Meta-Heuristic](https://github.com/jsprit/jsprit/wiki/Meta-Heuristic)
 
 Gives a basic description of the applied meta-heuristic.
