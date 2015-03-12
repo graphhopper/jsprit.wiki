@@ -1,5 +1,3 @@
-The bullet points show you what the respective example covers.
-
 #### [Multiple Depot VRP](https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP)
 - setting up a VRP with Multiple Depots
 - defining depots, vehicles and their types
