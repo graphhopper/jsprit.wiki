@@ -26,7 +26,7 @@ VehicleType vehicleType = vehicleTypeBuilder.build();
  * get a vehicle-builder and build a vehicle located at (10,10) with type "vehicleType"
  */
 VehicleImpl.Builder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
-vehicleBuilder.setStartLocationCoordinate(Coordinate.newInstance(10, 10));
+vehicleBuilder.setStartLocation(Location.newInstance(10, 10));
 vehicleBuilder.setType(vehicleType); 
 VehicleImpl vehicle = vehicleBuilder.build();
 </code></pre>
@@ -36,10 +36,10 @@ Second, define the deliveries as services. Make sure their size dimensions are i
  * build services with id 1...4 at the required locations, each with a capacity-demand of 1.
  * Note, that the builder allows chaining which makes building quite handy
  */
-Service service1 = Service.Builder.newInstance("1").addSizeDimension(WEIGHT_INDEX,1).setCoord(Coordinate.newInstance(5, 7)).build();
-Service service2 = Service.Builder.newInstance("2").addSizeDimension(WEIGHT_INDEX,1).setCoord(Coordinate.newInstance(5, 13)).build();
-Service service3 = Service.Builder.newInstance("3").addSizeDimension(WEIGHT_INDEX,1).setCoord(Coordinate.newInstance(15, 7)).build();
-Service service4 = Service.Builder.newInstance("4").addSizeDimension(WEIGHT_INDEX,1).setCoord(Coordinate.newInstance(15, 13)).build();
+Service service1 = Service.Builder.newInstance("1").addSizeDimension(WEIGHT_INDEX,1).setLocation(Location.newInstance(5, 7)).build();
+Service service2 = Service.Builder.newInstance("2").addSizeDimension(WEIGHT_INDEX,1).setLocation(Location.newInstance(5, 13)).build();
+Service service3 = Service.Builder.newInstance("3").addSizeDimension(WEIGHT_INDEX,1).setLocation(Location.newInstance(15, 7)).build();
+Service service4 = Service.Builder.newInstance("4").addSizeDimension(WEIGHT_INDEX,1).setLocation(Location.newInstance(15, 13)).build();
 </code></pre>
 
 and put vehicles and services together to setup the problem.
@@ -59,11 +59,11 @@ VehicleRoutingProblem problem = vrpBuilder.build();
 </code></pre>
 
 
-Third, solve the problem by defining and running an algorithm. Here it comes out-of-the-box. The SchrimpfFactory creates an algorithm which is an implementation of [Schrimpf et al.: Record Breaking Optimization Results Using the Ruin and Recreate Principle](http://www.sciencedirect.com/science/article/pii/S0021999199964136).
+Third, solve the problem by defining and running an algorithm. Here it comes out-of-the-box.
 <pre><code>/*
 * get the algorithm out-of-the-box. 
 */
-VehicleRoutingAlgorithm algorithm = new SchrimpfFactory().createAlgorithm(problem);		
+VehicleRoutingAlgorithm algorithm = Jsprit.createAlgorithm(problem);
 
 /*
 * and search a solution which returns a collection of solutions (here only one solution is constructed)

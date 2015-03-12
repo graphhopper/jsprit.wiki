@@ -32,7 +32,7 @@ VehicleType vehicleType = vehicleTypeBuilder.build();
  * to 0 by default).
  */
 VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
-vehicleBuilder.setStartLocationCoordinate(Coordinate.newInstance(40, 50));
+vehicleBuilder.setStartLocation(Location.newInstance(40, 50));
 vehicleBuilder.setLatestArrival(1236);
 vehicleBuilder.setType(vehicleType); 
 Vehicle vehicle = vehicleBuilder.build();
@@ -47,7 +47,7 @@ Build services 1-6 now by coding:
 //define a service-builder and initialise it with serviceId=1 and demand=10
 Service.Builder sBuilder1 = Service.Builder.newInstance("1").addSizeDimension(0,10);
 //set coordinate
-sBuilder1.setCoord(Coordinate.newInstance(45, 68))
+sBuilder1.setLocation(Location.newInstance(45, 68))
 //set service-time
 sBuilder1.setServiceTime(90);
 //set time-window
@@ -56,7 +56,7 @@ sBuilder1.setTimeWindow(TimeWindow.newInstance(912,967));
 Service service1 = sBuilder1.build();
 
 Service.Builder sBuilder2 = Service.Builder.newInstance("2").addSizeDimension(0,30);
-sBuilder2.setCoord(Coordinate.newInstance(45, 70));
+sBuilder2.setLocation(Location.newInstance(45, 70));
 sBuilder2.setServiceTime(90);
 sBuilder2.setTimeWindow(TimeWindow.newInstance(825,870));
 Service service2 = sBuilder2.build();
@@ -92,7 +92,7 @@ You might be interested in other algorithm configurations, <a href="https://gith
 <pre><code>/*
 * get the algorithm out-of-the-box. 
 */
-VehicleRoutingAlgorithm algorithm = new SchrimpfFactory().createAlgorithm(problem);		
+VehicleRoutingAlgorithm algorithm = Jsprit.createAlgorithm(problem);
 
 /*
 * and search a solution which returns a collection of solution (here only one solution is in the collection)

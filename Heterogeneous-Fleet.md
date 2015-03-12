@@ -58,13 +58,13 @@ To implement the above problem types you need to code:
  * here it is assumed the variable costs are dependent on distance (rather than time or any other measure)
  */
 VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("type1").addCapacityDimension(0,120).setCostPerDistance(1.0).build();
-VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
+VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType1).build();
 
 VehicleTypeImpl vehicleType2 = VehicleTypeImpl.Builder.newInstance("type2").addCapacityDimension(0,160).setCostPerDistance(1.2).build();
-VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
+VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType2).build();
 
 VehicleTypeImpl vehicleType3 = VehicleTypeImpl.Builder.newInstance("type3").addCapacityDimension(0,300).setCostPerDistance(1.4).build();
-VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType3).build();
+VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType3).build();
 
 //Use VehicleRoutingProblem.Builder to specify the problem
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
@@ -85,14 +85,14 @@ The only difference to the FSMD is that you specify fixed costs rather than dist
  * to 1.0 (which is the default value - thus you do not need to set explicitly).
  */
 VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("type1").addCapacityDimension(0,120).setFixedCosts(1000).build();
-VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
+VehicleImpl vehicle1 = VehicleImpl.Builder.newInstance("vehicle1").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType1).build();
 </code></pre>
 
 <p><b>FSMFD</b>
 
 Both fixed and variable costs are specified here such as
 <pre><code>VehicleTypeImpl vehicleType2 = VehicleTypeImpl.Builder.newInstance("type2").addCapacityDimension(0,160).setFixedCosts(1500).setCostPerDistance(1.2).build();
-VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
+VehicleImpl vehicle2 = VehicleImpl.Builder.newInstance("vehicle2").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType2).build();
 </code></pre>
 
 <p><b>HVRPD</b>
@@ -104,15 +104,15 @@ As already mentioned, the HVRP distinguishes itself from FSM such that the vehic
  * here it is assumed the variable costs are dependent on distance (rather than time or any other measure)
  */
 VehicleTypeImpl vehicleType1 = VehicleTypeImpl.Builder.newInstance("type1").addCapacityDimension(0,120).setCostPerDistance(1.0).build();
-VehicleImpl vehicle1_1 = VehicleImpl.Builder.newInstance("vehicle1_1").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
-VehicleImpl vehicle1_2 = VehicleImpl.Builder.newInstance("vehicle1_2").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType1).build();
+VehicleImpl vehicle1_1 = VehicleImpl.Builder.newInstance("vehicle1_1").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType1).build();
+VehicleImpl vehicle1_2 = VehicleImpl.Builder.newInstance("vehicle1_2").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType1).build();
 
 VehicleTypeImpl vehicleType2 = VehicleTypeImpl.Builder.newInstance("type2").addCapacityDimension(0,160).setCostPerDistance(1.2).build();
-VehicleImpl vehicle2_1 = VehicleImpl.Builder.newInstance("vehicle2_1").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
-VehicleImpl vehicle2_2 = VehicleImpl.Builder.newInstance("vehicle2_2").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType2).build();
+VehicleImpl vehicle2_1 = VehicleImpl.Builder.newInstance("vehicle2_1").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType2).build();
+VehicleImpl vehicle2_2 = VehicleImpl.Builder.newInstance("vehicle2_2").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType2).build();
 
 VehicleTypeImpl vehicleType3 = VehicleTypeImpl.Builder.newInstance("type3").addCapacityDimension(0,300).setCostPerDistance(1.4).build();
-VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setStartLocationCoordinate(Coordinate.newInstance(40, 40)).setType(vehicleType3).build();
+VehicleImpl vehicle3 = VehicleImpl.Builder.newInstance("vehicle3").setStartLocation(Location.newInstance(40, 40)).setType(vehicleType3).build();
 
 //Use VehicleRoutingProblem.Builder to specify the problem
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
