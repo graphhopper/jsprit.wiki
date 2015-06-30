@@ -51,7 +51,7 @@ new CarrierVehicleTypeLoader(carriers).loadVehicleTypes(vehicleTypes);
 </code></pre>
 
 Get the carrier you want to solve the problem for. Here, there is only one carrier with the carrierId 'gridCarrier'
-<pre><code>Carrier gridCarrier = carriers.getCarriers().get(new IdImpl("gridCarrier");
+<pre><code>Carrier gridCarrier = carriers.getCarriers().get(new IdImpl("gridCarrier"));
 </code></pre>
 
 Use jsprit to solve the vehicle-routing-problem for 'gridCarrier'.
@@ -76,7 +76,7 @@ vrpBuilder.setRoutingCost(netBasedCosts);
 VehicleRoutingProblem vrp = vrpBuilder.build();
 
 //read and create a pre-configured algorithms to solve the vrp
-VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vrp,"yourFolder/algorithm.xml);
+VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vrp,"yourFolder/algorithm.xml");
 
 //solve the problem
 Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
