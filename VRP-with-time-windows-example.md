@@ -31,7 +31,7 @@ VehicleType vehicleType = vehicleTypeBuilder.build();
  * time of 1236 (which corresponds to a operation time of 1236 since the earliestStart of the vehicle is set
  * to 0 by default).
  */
-VehicleBuilder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
+VehicleImpl.Builder vehicleBuilder = VehicleImpl.Builder.newInstance("vehicle");
 vehicleBuilder.setStartLocation(Location.newInstance(40, 50));
 vehicleBuilder.setLatestArrival(1236);
 vehicleBuilder.setType(vehicleType); 
