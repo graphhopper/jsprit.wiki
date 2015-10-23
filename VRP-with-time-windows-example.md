@@ -47,7 +47,7 @@ Build services 1-6 now by coding:
 //define a service-builder and initialise it with serviceId=1 and demand=10
 Service.Builder sBuilder1 = Service.Builder.newInstance("1").addSizeDimension(0,10);
 //set coordinate
-sBuilder1.setLocation(Location.newInstance(45, 68))
+sBuilder1.setLocation(Location.newInstance(45, 68));
 //set service-time
 sBuilder1.setServiceTime(90);
 //set time-window
@@ -60,11 +60,12 @@ sBuilder2.setLocation(Location.newInstance(45, 70));
 sBuilder2.setServiceTime(90);
 sBuilder2.setTimeWindow(TimeWindow.newInstance(825,870));
 Service service2 = sBuilder2.build();
-
+/*
 Service service3 = ...
 Service service4 = ...
 Service service5 = ...
 Service service6 = ...
+*/
 </code></pre>
 
 Put vehicle and services together to setup the problem.
@@ -73,8 +74,10 @@ Put vehicle and services together to setup the problem.
  */
 VehicleRoutingProblem.Builder vrpBuilder = VehicleRoutingProblem.Builder.newInstance();
 vrpBuilder.addVehicle(vehicle);
-vrpBuilder.addJob(service1).addJob(service2).addJob(service3).addJob(service4);
-vrpBuilder.addJob(service5).addJob(service6);
+vrpBuilder.addJob(service1).addJob(service2);
+/*
+vrpBuilder.addJob(service3).addJob(service4).addJob(service5).addJob(service6);
+*/
 /*
  * build the problem
  * by default, the problem is specified such that FleetSize is INFINITE, i.e. an infinite number of 
