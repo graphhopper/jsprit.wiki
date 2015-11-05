@@ -14,7 +14,7 @@ Structure of individual search strategies and modules:
 
 <pre><code>VehicleRoutingProblem problem = ...
 String myAlgorithmConfigXmlFilname = ...
-VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreate(problem, myAlgorithmConfigXmlFilename);</code></pre>
+VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(problem, myAlgorithmConfigXmlFilename);</code></pre>
 
 ##### In code
 
