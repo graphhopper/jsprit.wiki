@@ -36,7 +36,7 @@ Sponsors/Acknowledgement/Testimonials
 ##Contact
 
 ####Mailing List: 
-In the [mailing list](https://groups.google.com/group/jsprit-mailing-list) you can discuss jsprit related issues and you will probably get answers to your questions.
+In the [forum](https://discuss.graphhopper.com/) you can discuss jsprit related issues and you will probably get answers to your questions.
 
 ####Issue Tracker:
 For bugs, feature requests or similar use the [issue tracker](https://github.com/jsprit/jsprit/issues).
