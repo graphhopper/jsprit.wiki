@@ -81,7 +81,7 @@ VehicleRoutingAlgorithm vra = VehicleRoutingAlgorithms.readAndCreateAlgorithm(vr
 //solve the problem
 Collection<VehicleRoutingProblemSolution> solutions = vra.searchSolutions();
 //get best (here, there is only one)
-VehicleRoutingProblemSolution solution = Solutions.getBest(solutions);
+VehicleRoutingProblemSolution solution = Solutions.bestOf(solutions);
 </code></pre>
 
 You can now either display and analyse this solution with the tools described in [jsprit-example](https://github.com/jsprit/jsprit/wiki/More-Examples) or you can make use of matsim's dynamic visualizer 'OTFVis'. To get to know some prerequisites, please visit MATSim's <a href="http://www.matsim.org/docs/extensions/otfvis" target="blank_">OTFVIS-Site</a>.
