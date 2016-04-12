@@ -29,10 +29,10 @@ The following dependencies are required to compile and run jsprit.
 </tr>
 <tr>
 <td>graphstream</td>
-<td><a href="https://github.com/graphstream/gs-core/blob/master/LICENCE.LGPL">gs-ui</a></td>
+<td><a href="http://graphstream-project.org/download/">gs-ui</a></td>
 <td>1.2</td>
 <td>jar</td>
-<td><a href="http://www.jfree.org/jfreechart/">LGPLv3</a></td>
+<td><a href="https://github.com/graphstream/gs-ui/blob/master/README.mkd#copyright">CeCILL-C and LGPLv3</a></td>
 </tr>
 </table> 
 
