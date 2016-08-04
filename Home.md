@@ -15,7 +15,7 @@ Gives a basic description of the applied meta-heuristic.
 
 ## Modules and Dependencies
 
-Please read [Notice.md](https://github.com/graphhopper/jsprit/blob/master/NOTICE.md) to find out direct dependencies.
+Please read [Notice.md](https://github.com/graphhopper/jsprit/blob/master/NOTICE.md) to get to know the direct dependencies of each module.
 
 ## Building the latest jsprit master
 
