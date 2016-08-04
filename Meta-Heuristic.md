@@ -13,13 +13,15 @@ it is accepted as new best solution, whereupon a new <em>ruin-and-recreate</em> 
 These steps are repeated over and over again until a certain termination criterion is met 
 (e.g. computation time, #iterations, etc.).
 
+We extended the core algorithm described by [Schrimpf et al. (2000)](http://www.sciencedirect.com/science/article/pii/S0021999199964136) with strategies inspired by the great work of
+[Pisinger and Ropke (2007)](http://www.sciencedirect.com/science/article/pii/S0305054805003023).
+
 <b>Why this approach?</b>
 * it is best suited for complex problems that have many constraints and a discontinue solution space (Schrimpf et al. [2000, pg. 142]),
-* it is an all-purpose meta-heuristic that can be used to solve a number of classical VRP types, 
-* it provides good results to these types (see [Benchmarks](https://github.com/jsprit/jsprit/wiki/Benchmarks)), 
+* it is an all-purpose meta-heuristic that can be used to solve a number of classical VRP types,
 * it can be computed concurrently in an intuitive way, 
 * basic search strategies (or local moves) can be easily varied to small and large moves according to the complexity of the problem,
 * it can generate whole new neighborhood structures,
 * the number of search strategies can be kept low and thus 
 * it is appealing simple in structure and comparably easy to understand and 
-* there is a clear distinction between ruin and recreate which - the author thinks - makes constraint checking simpler.
+* there is a clear distinction between ruin and recreate which - we think - makes constraint checking much easier.
