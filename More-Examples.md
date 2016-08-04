@@ -1,3 +1,6 @@
+#### Code examples
+A number of code examples can be found [here](https://github.com/graphhopper/jsprit/tree/master/jsprit-examples/src/main/java/com/graphhopper/jsprit/examples). They show how to setup various vehicle routing problems as well as how to solve them. The title of the examples should convey the type of problem covered.
+
 #### [Multiple Depot VRP](https://github.com/jsprit/jsprit/wiki/Multiple-Depot-VRP)
 - setting up a VRP with Multiple Depots
 - defining depots, vehicles and their types
