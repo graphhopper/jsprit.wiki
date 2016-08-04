@@ -19,9 +19,11 @@ Please read [Notice.md](https://github.com/graphhopper/jsprit/blob/master/NOTICE
 
 ## Building the latest jsprit master
 
-`git clone https://github.com/graphhopper/jsprit.git`
-`cd jsprit`
-`mvn clean install`
+```
+git clone https://github.com/graphhopper/jsprit.git
+cd jsprit
+mvn clean install
+```
 
 
 ## Contributions
