@@ -13,13 +13,9 @@ Setting up jsprit and the like.
 
 Gives a basic description of the applied meta-heuristic.
 
-## [Benchmarks](https://github.com/jsprit/jsprit/wiki/Benchmarks)
+## Modules and Dependencies
 
-Shows a set of algorithm configurations benchmarked against classical benchmarking instances and their performances. These configurations are ready to use, i.e. you can load and use them within seconds.
-
-## [Modules and Dependencies](https://github.com/jsprit/jsprit/wiki/Modules-and-Dependencies)
-
-Describes the modules jsprit consists of and their according dependencies.
+Please read [Notice.md](https://github.com/graphhopper/jsprit/blob/master/NOTICE.md) to find out direct dependencies.
 
 ## [Building jsprit](https://github.com/jsprit/jsprit/wiki/Building-jsprit-with-maven) 
 
@@ -44,4 +40,4 @@ For bugs, feature requests or similar use the [issue tracker](https://github.com
 ####Email: 
 If you cannot get help in the mailing list or you just do not want to discuss your topic publicly, send an email to:
 
-info@jspr.it
+info@graphhopper.com
