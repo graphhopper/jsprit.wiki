@@ -17,9 +17,12 @@ Gives a basic description of the applied meta-heuristic.
 
 Please read [Notice.md](https://github.com/graphhopper/jsprit/blob/master/NOTICE.md) to find out direct dependencies.
 
-## [Building jsprit](https://github.com/jsprit/jsprit/wiki/Building-jsprit-with-maven) 
+## Building the latest jsprit master
 
-Build the code (to develop it).
+`git clone https://github.com/graphhopper/jsprit.git`
+`cd jsprit`
+`mvn clean install`
+
 
 ## Contributions
 
