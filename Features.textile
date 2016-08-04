@@ -8,12 +8,12 @@
 - service times
 - time windows
 - skills
-- profit maximizing jobs
+- priorities
 - possibility to define additional stateless and stateful constraints/conditions to account for the richness of your problem
 
 - benchmarks against classical problem instances
 - visualization tools
 - active development
 - comprehensive unit and integration tests
-- comprehensive docs with a number of code examples
-- open source (LGPLicence)
+- a number of code examples
+- open source (Apache v2)
