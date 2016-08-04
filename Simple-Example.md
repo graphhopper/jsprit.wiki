@@ -7,6 +7,7 @@ This example covers
 - writing out problem and solution,
 - plotting the solution,
 - printing solution stats.
+- logging
 
 [Add the latest release to your pom](https://github.com/jsprit/jsprit/wiki/Add-latest-release-to-your-pom).
 
@@ -152,3 +153,7 @@ or use the <em>very basic version</em> of the GraphStreamViewer which dynamicall
 
 
 You can find the entire code [here](https://github.com/graphhopper/jsprit/blob/master/jsprit-examples/src/main/java/com/graphhopper/jsprit/examples/SimpleExample.java).
+
+Logging
+
+From v1.6.3 on we switched from log4j to the [logging facade slf4j](http://www.slf4j.org/). This way you can plugin your the logger of your choice. If you want to use log4j, you just need to put the log4j config file in your resource folder like [this](https://github.com/graphhopper/jsprit/blob/master/jsprit-examples/src/main/resources/log4j2.xml). Additionally, you need to add two further dependencies to your pom much like it is done for the jsprit-examples module [here](https://github.com/graphhopper/jsprit/blob/master/jsprit-examples/pom.xml#L55-L66).
