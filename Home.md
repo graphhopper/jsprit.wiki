@@ -19,10 +19,29 @@ Please read [Notice.md](https://github.com/graphhopper/jsprit/blob/master/NOTICE
 
 ## Building the latest jsprit master
 
+#### Clone repository
 ```
 git clone https://github.com/graphhopper/jsprit.git
-cd jsprit
+```
+
+#### Install jsprit in your local maven repository
+```
 mvn clean install
+```
+
+#### Install without unit tests
+```
+mvn -DskipTests=true clean install
+```
+
+#### Run unit tests only
+```
+mvn clean test
+```
+
+#### Run unit and integration tests
+```
+mvn clean verify
 ```
 
 
