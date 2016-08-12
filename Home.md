@@ -22,6 +22,7 @@ Please read [Notice.md](https://github.com/graphhopper/jsprit/blob/master/NOTICE
 #### Clone repository
 ```
 git clone https://github.com/graphhopper/jsprit.git
+cd jsprit
 ```
 
 #### Install jsprit in your local maven repository
