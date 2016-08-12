@@ -30,7 +30,7 @@ cd jsprit
 mvn clean install
 ```
 
-#### Install without unit tests
+#### Install without unit testing
 ```
 mvn -DskipTests=true clean install
 ```
