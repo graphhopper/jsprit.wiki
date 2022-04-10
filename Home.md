@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 
 The doc has moved. This wiki will no longer be active anymore.
 Please visit [docs](https://github.com/graphhopper/jsprit/blob/master/docs/Home.md) to learn more. 
